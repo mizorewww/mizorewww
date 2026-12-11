@@ -37,10 +37,10 @@ First-year undergraduate at [SHIEP](https://www.shiep.edu.cn) in Shanghai. Build
   <a href="https://github.com/longbridge/gpui-kit"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-1-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/contrib-1-light.svg" /><img align="center" alt="longbridge/gpui-kit (33 commits)" src="./assets/contrib-1-light.svg" /></picture></a>
 </p>
 <p align="left">
-  <a href="https://github.com/longbridge/gpui-fast"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-2-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/contrib-2-light.svg" /><img align="center" alt="longbridge/gpui-fast (14 commits)" src="./assets/contrib-2-light.svg" /></picture></a>
+  <a href="https://github.com/Prism-Shadow/penguin-harness"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-2-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/contrib-2-light.svg" /><img align="center" alt="Prism-Shadow/penguin-harness (8 commits)" src="./assets/contrib-2-light.svg" /></picture></a>
 </p>
 <p align="left">
-  <a href="https://github.com/qqqqqf-q/Arkloop"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-3-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/contrib-3-light.svg" /><img align="center" alt="qqqqqf-q/Arkloop (1 commit)" src="./assets/contrib-3-light.svg" /></picture></a>
+  <a href="https://github.com/longbridge/gpui-fast"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-3-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/contrib-3-light.svg" /><img align="center" alt="longbridge/gpui-fast (14 commits)" src="./assets/contrib-3-light.svg" /></picture></a>
 </p>
 <!-- CONTRIBUTIONS:END -->
 
