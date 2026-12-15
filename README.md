@@ -67,6 +67,12 @@ First-year undergraduate at [SHIEP](https://www.shiep.edu.cn) in Shanghai. Build
 
 <!-- SPONSORS:START -->
 
+#### Sponsors
+
+<p align="left">
+  <a href="https://github.com/airyland" title="Airyland"><img src="https://avatars.githubusercontent.com/u/559179?u=476048642dbc5e4c8d0e60d7bb20a03b41340a69&amp;v=4&s=72" width="36" height="36" alt="@airyland" /></a> <a href="https://github.com/akazwz" title="akazwz"><img src="https://avatars.githubusercontent.com/u/50396286?u=8c364a02bb775b11d0398f2eca9506715a29f9e8&amp;v=4&s=72" width="36" height="36" alt="@akazwz" /></a> <a href="https://github.com/AsperforMias" title="AsperforMias"><img src="https://avatars.githubusercontent.com/u/109743670?u=b410f3836ec8574008600e59d745b39ba7ebbc96&amp;v=4&s=72" width="36" height="36" alt="@AsperforMias" /></a> <a href="https://github.com/LonelyRyF" title="_RyF"><img src="https://avatars.githubusercontent.com/u/153427295?u=46da5eaa736c8bbef05c74724c7669989dd0c79b&amp;v=4&s=72" width="36" height="36" alt="@LonelyRyF" /></a> <a href="https://github.com/kleedaisuki" title="moeSegFault"><img src="https://avatars.githubusercontent.com/u/189504231?u=d16a99ddd47d5cc9c447fcf1357a698c0cb365d3&amp;v=4&s=72" width="36" height="36" alt="@kleedaisuki" /></a>
+</p>
+
 <!-- SPONSORS:END -->
 
 <details>
