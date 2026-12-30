@@ -37,7 +37,7 @@ First-year undergraduate at [SHIEP](https://www.shiep.edu.cn) in Shanghai. Build
   <a href="https://github.com/longbridge/gpui-kit"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-1-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/contrib-1-light.svg" /><img align="center" alt="longbridge/gpui-kit (33 commits)" src="./assets/contrib-1-light.svg" /></picture></a>
 </p>
 <p align="left">
-  <a href="https://github.com/Prism-Shadow/penguin-harness"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-2-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/contrib-2-light.svg" /><img align="center" alt="Prism-Shadow/penguin-harness (15 commits)" src="./assets/contrib-2-light.svg" /></picture></a>
+  <a href="https://github.com/Prism-Shadow/penguin-harness"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-2-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/contrib-2-light.svg" /><img align="center" alt="Prism-Shadow/penguin-harness (16 commits)" src="./assets/contrib-2-light.svg" /></picture></a>
 </p>
 <p align="left">
   <a href="https://github.com/longbridge/gpui-fast"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-3-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/contrib-3-light.svg" /><img align="center" alt="longbridge/gpui-fast (14 commits)" src="./assets/contrib-3-light.svg" /></picture></a>
@@ -47,12 +47,12 @@ First-year undergraduate at [SHIEP](https://www.shiep.edu.cn) in Shanghai. Build
 ### Recent Writing
 
 <!-- WRITING:START -->
+- <samp>2026-12-30</samp> — [Making Qwen4 Decode at 350 Tokens/s on an M3 Max](https://mizore.blog/en/posts/qwen4-350-tokens-per-second-on-m3-max/) · [<samp>ZH</samp>](https://mizore.blog/posts/qwen4-350-tokens-per-second-on-m3-max/)
 - <samp>2026-11-25</samp> — [Offline Distillation of Word Frequencies and a Grammar Model for Rime](https://mizore.blog/en/posts/rime-llm-word-frequency/) · [<samp>ZH</samp>](https://mizore.blog/posts/rime-llm-word-frequency/)
 - <samp>2026-11-24</samp> — [From Transformer Matrix Flows to Modern Optimizer Derivations (SGD → AdamW → Muon)](https://mizore.blog/en/posts/from-transformer-matrices-to-muon/) · [<samp>ZH</samp>](https://mizore.blog/posts/from-transformer-matrices-to-muon/)
 - <samp>2026-11-19</samp> — [When AI Enters the Firm: The Economics of Individual Competence and Coordination Boundaries](https://mizore.blog/en/posts/organizing-intelligence/) · [<samp>ZH</samp>](https://mizore.blog/posts/organizing-intelligence/)
 - <samp>2026-11-18</samp> — [Glance: Eight Questions in One Forward Pass—and the Nerve to Say “Not There”](https://mizore.blog/en/posts/glance-single-prefill-decision-model/) · [<samp>ZH</samp>](https://mizore.blog/posts/glance-single-prefill-decision-model/)
 - <samp>2026-11-16</samp> — [How to Live a Happier Life](https://mizore.blog/en/posts/live-a-happier-life/) · [<samp>ZH</samp>](https://mizore.blog/posts/live-a-happier-life/)
-- <samp>2026-11-10</samp> — [One-Click Qwen3.8-Flash-Next (262K Context) on Google Colab G4](https://mizore.blog/en/posts/colab-g4-qwen38-flash-next-262k/) · [<samp>ZH</samp>](https://mizore.blog/posts/colab-g4-qwen38-flash-next-262k/)
 
 <samp><a href="https://mizore.blog/en/">All posts →</a> · <a href="https://mizore.blog">中文</a> · <a href="https://mizore.blog/en/feed.xml">RSS</a></samp>
 <!-- WRITING:END -->
